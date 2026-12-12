@@ -63,8 +63,17 @@ By the end of this workshop, you will have built a working AI travel assistant a
 The goal is to move beyond applications that simply generate responses and start building applications that can understand requests, make decisions, and take action.
 
 ## Code 
-- [Starter Project](/TravelApp-Starter.zip)
-- [Final Project](/TravelApp-Final.zip)
+- [Starter Project (OpenAI routing)](/TravelApp-Starter.zip)
+- [Final Project (OpenAI routing)](/TravelApp-Final.zip)
+
+This fork also keeps both versions side by side so the two intent-routing approaches can be compared:
+
+| Folder | Intent routing |
+|---|---|
+| [`OpenAI/`](/OpenAI) | OpenAI Decisions API (same code as the zips above) |
+| [`Claude/`](/Claude) | Claude Messages API with structured output (set `ANTHROPIC_API_KEY` in the Xcode scheme) |
+
+Each folder contains `TravelApp-Starter` and `TravelApp` (final).
 
 ## Resources 
 - [Foundation Models Official Documentation](https://developer.apple.com/documentation/foundationmodels)
