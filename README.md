@@ -66,12 +66,13 @@ The goal is to move beyond applications that simply generate responses and start
 - [Starter Project (OpenAI routing)](/TravelApp-Starter.zip)
 - [Final Project (OpenAI routing)](/TravelApp-Final.zip)
 
-This fork also keeps both versions side by side so the two intent-routing approaches can be compared:
+This fork also keeps three versions side by side so the intent-routing approaches can be compared:
 
 | Folder | Intent routing |
 |---|---|
 | [`OpenAI/`](/OpenAI) | OpenAI Decisions API (same code as the zips above) |
 | [`Claude/`](/Claude) | Claude Messages API with structured output (set `ANTHROPIC_API_KEY` in the Xcode scheme) |
+| [`JEV/`](/JEV) | TypeSafe Jev System One API, a decision model that returns a choice with confidence and probabilities (set `JEV_API_KEY` in the Xcode scheme) |
 
 Each folder contains `TravelApp-Starter` and `TravelApp` (final).
 
